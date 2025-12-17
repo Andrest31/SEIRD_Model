@@ -1,0 +1,2 @@
+N,time_seconds,I_peak,t_peak_I,U_peak,t_peak_U,INF_peak,t_peak_INF,final_R,final_D,beta,p_asym,gamma_I,gamma_U,mu_I,mu_U,I0,U0,contacts,T,seed
+5000,72.98750615119934,2495,39,1069,41,3553,39,4689,164,0.05,0.3,0.02,0.02,0.001,0.0001,10,0,5,200,42
